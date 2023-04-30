@@ -1,6 +1,6 @@
 # Contents
 
-- [[Home]]
-- [[Local Development]]
-  - [[Project Setup]]
-  - [[Documentation]]
+- ## [[Home]]
+- ## [[Local Development]]
+  - ### [[Project Setup]]
+  - ### [[Documentation]]
