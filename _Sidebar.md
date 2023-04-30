@@ -10,6 +10,6 @@
   - [[Loads]]
 - [[Steel Reinforcement Modeling]]
 - [[Structural Analysis]]
-  - [[Footings Analysis]]
+  - [[Footings]]
     - [[Isolated Footing with Centric Load]]
     - [[Combined Footing with 2 Columns]]
