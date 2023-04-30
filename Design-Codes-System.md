@@ -115,5 +115,5 @@ It must have the following:
 
 # Related PRs
 
-https://github.com/PradaIng/structuraid-core/pull/18
-https://github.com/PradaIng/structuraid-core/pull/58
+- https://github.com/PradaIng/structuraid-core/pull/18
+- https://github.com/PradaIng/structuraid-core/pull/58
