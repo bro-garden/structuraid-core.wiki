@@ -13,3 +13,5 @@
   - [[Footings]]
     - [[Isolated Footing with Centric Load]]
     - [[Combined Footing with 2 Columns]]
+- [[Structural Design]]
+  - [[Design Patterns Investigation]]
