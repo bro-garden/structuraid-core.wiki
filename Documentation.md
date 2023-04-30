@@ -12,8 +12,8 @@ https://rubydoc.info/gems/yard/file/docs/GettingStarted.md#documenting-custom-ds
 
 Also, you can run the `yard server -r` command to run up a local server where the documentation can be previewed.
 
-# System guides / Technical wiki
+# System guides / Structural engineering wiki
 
-This wiki will cover the documentation over the systems built in this gem. These will be less specific than the gem API docs, and will cover more information at the software architecture level, or at the structural engineering level.
+This wiki will cover the documentation of the systems built in this gem. These will be less specific than the gem API docs and will cover more information at the software architecture level, or at the structural engineering level.
 
 https://github.com/PradaIng/structuraid-core/wiki
