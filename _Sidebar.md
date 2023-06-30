@@ -14,5 +14,6 @@
   - [[Footings]]
     - [[Isolated Footing with Centric Load]]
     - [[Combined Footing with 2 Columns]]
+    - [[Centric Isolated Footings Test Plan]]
 - [[Structural Design]]
   - [[Design Patterns Investigation]]
